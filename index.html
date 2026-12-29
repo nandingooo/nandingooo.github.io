@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nandingoo Erdenebat</title>
+<meta name="claude:search" content="A personal portfolio website for Nandingoo Erdenebat, an M.S. in Artificial Intelligence student. It has a short bio, projects, experience, skills and contact links in a simple single-column layout.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#171717;--mute:#6f6f6f;--line:#e8e8e8}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--fg:#ededed;--mute:#999;--line:#2a2a2a}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main,header{max-width:612px;margin:0 auto;padding:0 24px}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--mute)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;gap:10px 20px;flex-wrap:wrap;align-items:center;padding-top:64px;font-size:14px}
+header a{text-decoration:none;color:var(--mute)}
+header a:hover{color:var(--fg)}
+header .me{color:var(--fg);font-weight:600}
+</style>
+<header>
+<a class="me" href="#top">NE</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#travel">Travel</a><a href="#contact">Contact</a>
+</header>
+<main id="top">
+<style>
+.hero{padding:96px 0 40px}
+.name{font-size:14px;color:var(--mute);margin:0 0 12px;font-weight:400}
+.big{font-size:clamp(23px,5.4vw,33px);line-height:1.5;letter-spacing:-.015em;margin:0 0 22px}
+section{padding-top:72px}
+h2{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:500;margin:0 0 8px}
+.item{padding:22px 0;border-bottom:1px solid var(--line)}
+.item h3{font-size:17px;margin:0;font-weight:600;line-height:1.45}
+.item p{margin:8px 0 0}
+.meta{font-size:13px;color:var(--mute)}
+.item p.meta{margin-top:4px}
+</style>
+<div class="hero">
+<h1 class="name">Nandingoo Erdenebat</h1>
+<p class="big">AI graduate student at Santa Clara University. I'm from Mongolia, studied in Beijing, and now live in California. I build machine learning models and the data pipelines behind them.</p>
+<p class="big">I'm looking for a summer 2027 internship in AI/ML or software engineering.</p>
+</div>
+
+<section id="projects">
+<h2>Projects</h2>
+<article class="item">
+<h3>Faster diffusion super-resolution</h3>
+<p class="meta">Deep Learning course project · 2026</p>
+<p>Made image super-resolution 2.9x faster (22.8 s to 8.0 s per image) with no retraining, by replacing a 200-step sampler with a 20-step one. An edge-guided selection method also raised PSNR by 1.54 dB on 83 held-out DRealSR images.</p>
+</article>
+<article class="item">
+<h3>Far from help: fire stations and large wildfires</h3>
+<p class="meta">CSEN 281 capstone · 2026</p>
+<p>Joined 2.66M US wildfire records to 52K fire stations. Each doubling of distance to the nearest station went with about 1.8 times the adjusted odds of a 100+ acre fire. Built a calibrated XGBoost model with SHAP explanations (ROC-AUC 0.863).</p>
+</article>
+<article class="item">
+<h3>Income classifier</h3>
+<p class="meta">Personal project · 2026</p>
+<p>An end-to-end scikit-learn pipeline on about 48,800 US Census records, comparing logistic regression and random forest.</p>
+</article>
+<article class="item">
+<h3>Generative AI adoption in Mongolia</h3>
+<p class="meta">Undergraduate thesis, Peking University · 2024–2025</p>
+<p>A mixed-methods study with 300 survey responses and 20 expert interviews on what drives adoption, trust and localization.</p>
+</article>
+<p class="meta"><a href="https://github.com/nandingooo">Code on GitHub</a></p>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<article class="item">
+<h3>Data Analyst, Software Consulting Service LLC</h3>
+<p class="meta">Ulaanbaatar · Jan–Jun 2026</p>
+<p>Maintained 200+ automated ETL jobs validating 220M+ rows, fixed pipeline failures, and built live SQL dashboards for a government client.</p>
+</article>
+<article class="item">
+<h3>IT Risk Staff Associate, EY Mongolia</h3>
+<p class="meta">Ulaanbaatar · Aug–Oct 2025</p>
+<p>Supported SOC 2 readiness by checking technical evidence and IT controls and coordinating fixes with stakeholders.</p>
+</article>
+<article class="item">
+<h3>Data Analyst, Embassy of Mongolia</h3>
+<p class="meta">Beijing · Jul–Sep 2024</p>
+<p>Built Tableau dashboards that turned operational data into information staff could act on.</p>
+</article>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<article class="item">
+<h3>Education</h3>
+<p>Santa Clara University, M.S. in Artificial Intelligence<br><span class="meta">Expected June 2028</span></p>
+<p>Peking University, B.M. in Information Management &amp; Information Systems<br><span class="meta">2020–2025</span></p>
+</article>
+<article class="item">
+<h3>Skills</h3>
+<p>Python, SQL, C, R · deep learning, computer vision, XGBoost, scikit-learn · ETL, FastAPI, REST APIs, pytest · Git, Docker, Linux, Tableau · Claude and Codex</p>
+</article>
+<article class="item">
+<h3>Languages</h3>
+<p>Mongolian (native), Chinese (Fluent)</p>
+</article>
+</section>
+
+<section id="travel">
+<h2>Travel</h2>
+<article class="item">
+<h3><a href="https://whc.unesco.org/en/list/640">Zhangjiajie National Park</a></h3>
+<p class="meta">China</p>
+</article>
+<article class="item">
+<h3><a href="https://www.lonelyplanet.com/peru/amazon-basin">Amazon rainforest</a></h3>
+<p class="meta">Peru</p>
+</article>
+<article class="item">
+<h3><a href="https://whc.unesco.org/en/list/274/">Machu Picchu</a></h3>
+<p class="meta">Peru</p>
+</article>
+<article class="item">
+<h3><a href="https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories">Stonehenge</a></h3>
+<p class="meta">England</p>
+</article>
+</section>
+
+<section id="contact" style="padding-bottom:120px">
+<h2>Contact</h2>
+<p class="big">Hiring for summer 2027? I'd love to hear from you.</p>
+<p><a href="mailto:nerdenebat@scu.edu">nerdenebat@scu.edu</a><br>
+<a href="https://www.linkedin.com/in/nandingooerdenebat">linkedin.com/in/nandingooerdenebat</a><br>
+<a href="https://github.com/nandingooo">github.com/nandingooo</a></p>
+</section>
+</main>
+</body>
+</html>
